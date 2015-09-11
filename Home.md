@@ -3,16 +3,17 @@ Welcome to the CSCI_150_AG_Project wiki!
 
 ## Project_Segments
 
--Employees
+###Employees
 * Tracks employees and manages their profile information and allows the user to have a database of employee's information
 * Tracks payroll and tracks other insurance records dealing with employees
 * Can track payments dealing with contractors
--Expenses
 
--Income
+###Expenses
 
--Clients
+###Income
 
--Records
+###Clients
 
--Overall_Business_Standing 
+###Records
+
+###Overall_Business_Standing 
