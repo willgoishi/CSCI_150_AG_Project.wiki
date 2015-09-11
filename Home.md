@@ -6,12 +6,15 @@ Welcome to the CSCI_150_AG_Project wiki!
 ###Employees
 * Tracks employees and manages their profile information and allows the user to have a database of employee's information
 * Tracks payroll and tracks other insurance records dealing with employees
-* Can track payments dealing with contractors
+* Can track payments dealing with contractors <additional feature>
 
 ###Expenses
-* Calculates total cost of items
+* Calculates total cost of items <reports the outflow>
 * Tracks recurring items and gives the user a report of what purchases took place and quantity of purchase
 * Type of purchase and its placement towards being used as a tax right off <equipment,gas,etc.>
+
+* Feature that reports future value of planting a certain area of crop based on all the necessary expenses
+  * This feature will also report the estimated time before profits can actually be earned 
 
 ###Income
 * Tracks sales, along with the quantity of sales
