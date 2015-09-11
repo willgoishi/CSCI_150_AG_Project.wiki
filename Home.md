@@ -9,11 +9,21 @@ Welcome to the CSCI_150_AG_Project wiki!
 * Can track payments dealing with contractors
 
 ###Expenses
+* Calculates total cost of items
+* Tracks recurring items and gives the user a report of what purchases took place and quantity of purchase
+* Type of purchase and its placement towards being used as a tax right off <equipment,gas,etc.>
 
 ###Income
-
+* Tracks sales, along with the quantity of sales
+ 
 ###Clients
+* Takes note of clients and who purchases what crops and at what quantity
+* Informs the user of market trends and the prices of certain crops based off certain clients
 
 ###Records
+* Creates a record of sales per each year
+* Develops a comparison model between profits between the differing years
 
 ###Overall_Business_Standing 
+* Reports the overall business standing between years
+* Gives a graphical view of the total net gains the Ag company made considering all the factors/ expenses dealt with in Agriculture
