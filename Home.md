@@ -1,7 +1,7 @@
 Welcome to the CSCI_150_AG_Project wiki!
 # Agriculture Business Management Software
 
-## Project_Segments
+## Project Segments
 
 ###Employees
 * Tracks employees and manages their profile information and allows the user to have a database of employee's information
@@ -24,6 +24,6 @@ Welcome to the CSCI_150_AG_Project wiki!
 * Creates a record of sales per each year
 * Develops a comparison model between profits between the differing years
 
-###Overall_Business_Standing 
+###Overall Business Standing Report
 * Reports the overall business standing between years
 * Gives a graphical view of the total net gains the Ag company made considering all the factors/ expenses dealt with in Agriculture
