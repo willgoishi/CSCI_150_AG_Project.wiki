@@ -24,6 +24,7 @@ Welcome to the CSCI_150_AG_Project wiki!
 * Informs the user of market trends and the prices of certain crops based off certain clients
 
 ###Records
+* Records employees and equipment 
 * Creates a record of sales per each year
 * Develops a comparison model between profits between the differing years
 
