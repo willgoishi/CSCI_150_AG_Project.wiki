@@ -9,3 +9,5 @@ Will's Records UML
 
 Ai's Clients UML
 ![](http://i57.tinypic.com/331lt6w.png)
+
+Jarrett's Employee's UML 
