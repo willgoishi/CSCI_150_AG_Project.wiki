@@ -24,9 +24,12 @@ Welcome to the CSCI_150_AG_Project wiki!
 * Informs the user of market trends and the prices of certain crops based off certain clients
 
 ###Records
-* Records employees and equipment 
+* Records employees, sales, and payroll: functionalities created for all uses of recording 
+* Database creation/ deletion functionalities along with the ability to store info
 * Creates a record of sales per each year
+* Can print out a report of all the years and totals of what was made that year 
 * Develops a comparison model between profits between the differing years
+* Can Record Payroll and then give the user the ability to search all the payroll for a specific year
 
 ###Overall Business Standing Report
 * Reports the overall business standing between years
