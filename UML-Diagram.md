@@ -5,8 +5,7 @@ Andy's Income UML
 ![](http://i62.tinypic.com/2cdii6a.png)
 
 Will's Records UML
-![](http://i57.tinypic.com/28hn0pz.jpg)
-
+![](http://i68.tinypic.com/2n65g1f.png)
 Ai's Clients UML
 ![](http://i57.tinypic.com/331lt6w.png)
 
