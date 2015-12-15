@@ -1,5 +1,6 @@
 Welcome to the CSCI_150_AG_Project wiki!
 # Agriculture Business Management Software
+Applying both a mix of agile methods and plan driven techniques, our project will span over a scope of objectives organized and split into sections. This method will allow work to be specific towards each developer and through these two software processes it will ideally give us the pros of both agile and plan driven methods. Plan driven processes will be derived by the segments below and agile methods will allow us to adopt changes if problems arise that create roadblocks that stop further development or if there are errors not spotted by the plan set forth. 
 
 ## Project Segments
 
