@@ -105,112 +105,324 @@ Jarrett Schott – Programmer with focus on Employees class and its functionalit
 Kwong Keong So - Programmer with focus on the Income class and its functionalities and UML design for project<Income>
 
 
-##HOURS CHART –  (TWO WEEK INTERVALS)
+##HOURS CHART –  (ONE WEEK INTERVALS)
 ###9/8/15- 9/15/15 Hours
-****William Goishi****
-10
+****William Goishi**** 10
+
 Class setup and UML diagram design. Learned python.
 
-****Felipe Vargas****
-6
+****Felipe Vargas**** 6
+
 Planned out my project part and which functions it would have. Also did a UML of my project
 
-****Ai Enkoji****
-7
-Read about, researched, and got familiarized with python and sqlite.   
-Drew visual tree diagrams and other visual organizations such as UML 
-diagram.   Planned out what functions and requirements would be needed
- for the Clients class
+****Ai Enkoji**** 7
+
+Read about, researched, and got familiarized with python and sqlite. Drew visual tree diagrams and other visual organizations such as UML diagram. Planned out what functions and requirements would be needed for the Clients class
+
+****Jarrett Schott**** 6
+
+Figured out a rough draft of my part of the project and exactly what it needed to have implemented in it. Started researching and learning a little bit of Python.
+
+****Kwong Keong So**** 4
+
+(Research and planning, working on Database)
 
 
 
-###9/15/15-9/22/15 Hours
+###9/15/15-9/22/15 Hours 
+****Wiliam Goishi**** 12
+
+Finished class set up and worked on developing the databases for records.
 
 
-###9/22/15-9/29/15 Hours	
+****Felipe Vargas**** 7
+
+Messed around with Python and created small "testing" functions for the project. Mostly testing the Python waters.
+
+
+****Ai Enkoji**** 7
+
+Continued learning python and sqlite. Began creating basic functions such as creating database and adding data into database. Fixed errors on the above functions.
+
+****Jarrett Schott**** 6
+
+Fixed the initial design of my part of the project so it implements all features expected in the employee class. Started Code Academy Python tutorial. Got the basics down. 
+
+****Kwong Keong So**** 6
+
+(Working on Database and Main)
+
+
+
+###9/22/15-9/29/15 Hours
+****Wiliam Goishi**** 12
+
+Finished the database records and worked on storing functions and retrieving functions.
+Also worked on deleting databases and matched variables between the databases so fetching of data was fluent. 
+
+****Felipe Vargas**** 10
+
+Extensively mapped out the functions that will be implemented in my part and it's required inputs. Also did research on mySQLite.
+
+
+****Ai Enkoji**** 9
+
+Continued writing functions from previous week and added functions for retrieving and storing data approx. 5 functions (committed to github)
+
+****Jarrett Schott**** 10
+
+Made the UML diagram for the employee part of the project. Almost finished the tutorial on Code Academy for Python. Started both the employee class and employee database class. Mostly worked on employee class however. 
+
+****Kwong Keong So****	5
+
+(Working on Database, Main, and Income)
 
 
 ###9/29/15-10/6/15 Hours
+****Wiliam Goishi**** 16
+
+Began testing and tracing of functions to make sure all functionalities met the standards set.
+Also managed team performance.
+
+****Felipe Vargas**** 12
+
+Began writing organized code for the program. At this time, I created the expense class and it's default constructor. I also created the bare functions for the expense part of the application.
+
+****Ai Enkoji**** 8
+
+Logic and error checking. Began creating a search function that will search for customers by name.
+
+****Jarrett Schott**** 8
+
+Finished the Code Academy Python Tutorial, continued to work on the Employee class and Employee Database class. Started to learn MySQLite and how to create a database, etc.
+
+****Kwong Keong So**** 8
+
+(Working on Database, Main, and Income, UML Diagram making)
 
 
 ###10/6/15-10/13/15 Hours
+****Wiliam Goishi**** 22
+
+Traced class functionality and develop room for future features to be set up.
+Began and finished applications for searching and categorizing data. Started learning python GUI application.
+
+
+****Felipe Vargas**** 12
+
+Worked on finishing up the code for the expense part of the program. Further split the program into more defined sections (Trees, Animals, Machines) in order to have a more specif classification of the inventory. Also worked on rewriting my code in order to make it more organized format and easier to debug if a problem was to arise.
+
+
+****Ai Enkoji**** 10
+
+Worked on search function and began a functions that will return only one client when searched for. Continued fixing code and logic errors. 
+
+
+****Jarrett Schott**** 8
+
+Finished both employee and employee database classes. Starting to watch tutorials on Tkinter so I can start the employee GUI class. 
+
+
+****Kwong Keong So**** 8
+
+(Fixing and debugging)
 
 
 ###10/13/15-10/20/15 Hours
+****Wiliam Goishi**** 15
 
+Gui class development and testing. Managed and set up templates for teammates towards what needed completion
+
+****Felipe Vargas**** 14
+
+Began work on the expense class GUI. Did a few online tutorials to better understand Tkinter. Spend most of the time figuring out how to properly and efficiently use Tkinter functions.
+
+
+****Ai Enkoji**** 10
+
+Finished up the code for the clients class and its functions. Began working on GUI for clients class.  Read about, researched, and got familiarized for the GUI and its syntax. 
+
+****Jarrett Schott**** 0
+
+Out of country, no internet or computer access.
+
+
+****Kwong Keong So**** 7
+
+(Fixing and debugging)
 
 ###10/20/15-10/27/15 Hours
+****Wiliam Goishi**** 12
+
+Refined Gui class and began testing and linking of functions toward interface and usage.
+
+****Felipe Vargas**** 12
+
+Made progress on the expense GUI. Finished the code for a global frame refresh function for when new functions are needed to run in the same window frame. Also, I am mostly finished with the GUI code for the expense part.Still working on finishing some quirks and adding a few more functions. 
+
+
+****Ai Enkoji**** 10
+
+Rewrote search functions for better accuracy and fixed errors(committed to github). Added a search for clients by product. Worked on GUI class. 
+
+****Jarrett Schott**** 10
+
+Rewrote search functions for better accuracy and fixed errors(committed to github). Added a search for clients by product. Worked on GUI class. 
+
+****Kwong Keong So**** 10
+
+Rewrote search functions for better accuracy and fixed errors(committed to github). Added a search for clients by product. Worked on GUI class. 
 
 
 
 
+###10/27/15-11/4/15
+****William Goishi**** 14
 
-	10/27/15-
-11/4/15	11/4/15-
-11/11/15	11/11/15-11/18/15	11/18/15-
-11/25/15	11/25/15-12/2/15	12/2/15-12/8/15
-William Goishi	Hours: 14
 Adding additional features such as payroll records. 
-Implemented a new framework for Gui. 	10
-Added the implementation of Payroll and completed functionalities in further detail with payroll. Learned and adapted new techniques in developing the framework and connection between functionality and imagery.
-	7
-Learned about priority of an application and what causes errors among transferring positional arguments between the GUI and the classes associated with the GUI. Adapted a new technique to control the positional arguments a function took and reformatted all widgets to this standard. Documented in text descriptions of the widgets and what each does.
+Implemented a new framework for Gui. 
 
-	13
-Approached/completed most linkage between the files and looked more in depth into other widgets that were offered in the tkinter library. Also established an overall view of how each teammate’s classes would link in to the overall project. In days after the 25 of November I finished connections and did some testing to make sure the search and append functionalities were transferring well when called through the command. 
 
-		
-Felipe Vargas	Hours: 10
+****Felipe Vargas**** 10
+
 Continued working on the expenses GUI. Finished with the proper transitions between frames and implementing the database.
-	10
+
+****Ai Enkoji**** 10
+
+Continued work on GUI class and trying to have it properly connect to functionality code
+
+
+****Jarrett Schott**** 6
+
+Continued to work on the GUI and ensure other classes are working properly. Worked on some documentation in my code
+
+****Kwong Keong So**** 8
+
+GUI research and building
+
+	
+###11/4/15-11/11/15
+****William Goishi**** 10
+
+Added the implementation of Payroll and completed functionalities in further detail with payroll. Learned and adapted new techniques in developing the framework and connection between functionality and imagery.
+
+
+****Felipe Vargas**** 10
+
 Changed my database from 3 separate databases to 1 database that had 6 table inside each. 3 tables for the general database and 3 detailed databases.
 
-	15 
+
+****Ai Enkoji**** 10
+
+Continued work from previous week of working on GUI code 
+
+
+****Jarrett Schott**** 6
+
+Still working on getting the GUI to look and work exactly how it needs to work. Finished first window, need to work on transitions between windows when clicking on a button.
+
+
+****Kwong Keong So**** 6
+
+Still working on getting the GUI to look and work exactly how it needs to work. Finished first window, need to work on transitions between windows when clicking on a button.
+
+	
+
+###11/11/15-11/18/15
+****William Goishi**** 7
+
+Learned about priority of an application and what causes errors among transferring positional arguments between the GUI and the classes associated with the GUI. Adapted a new technique to control the positional arguments a function took and reformatted all widgets to this standard. Documented in text descriptions of the widgets and what each does.
+
+
+****Felipe Vargas**** 15
+ 
 Worked on displaying the table on the GUI. Learned to create a table on tkinter and how to display different columns.
 
-	20
+
+****Ai Enkoji**** 12
+
+Found error where certain syntax in functionality code could not be read by tkinter -> began major review and change of functionality code
+
+
+****Jarrett Schott**** 6
+
+Working on the transitions between windows when a button is pressed
+
+
+****Kwong Keong So**** 6
+
+Working on the transitions between windows when a button is pressed
+
+
+
+###11/18/15-11/25/15	
+****William Goishi**** 13
+
+Approached/completed most linkage between the files and looked more in depth into other widgets that were offered in the tkinter library. Also established an overall view of how each teammate’s classes would link in to the overall project. In days after the 25 of November I finished connections and did some testing to make sure the search and append functionalities were transferring well when called through the command. 
+
+
+****Felipe Vargas**** 20
+
 Finished up work on the table GUI. Also continued on my database work. I then continued to work on properly displaying the database and making the items clickable. Whenever the user was looking at the general database, they could double click on the item and switch to a detailed view.
 
-	12 
+
+****Ai Enkoji**** 19
+
+Continued working on reviewing and reworking functionality code and comparing with GUI code
++ worked on slides for presentation
+
+
+****Jarrett Schott**** 6
+
+Working on creating the add employee page where it allows the client to input 
+
+
+****Kwong Keong So**** 8
+
+redesigning GUI and improvising look of GUI
+
+
+
+###11/25/15-12/2/15
+****William Goishi****
+
+****Felipe Vargas**** 12
+ 
 Finished up the GUI portion of the program.  Polished the code and finished on the commenting. Updated the GitHub code.
 
-	
-Ai Enkoji	Hours: 10
-Continued work on GUI class and trying to have it properly connect to functionality code	10
-Continued work from previous week of working on GUI code 	12
-Found error where certain syntax in functionality code could not be read by tkinter -> began major review and change of functionality code	19
-Continued working on reviewing and reworking functionality code and comparing with GUI code
-+ worked on slides for presentation	17
+
+****Ai Enkoji**** 17
+
 Finished with functionality code review and rework and committed to GitHub and also began review and rework on GUI code to match new functionality code
-+ minor work on slides for presentation	5
-Made minor updates to polish the functionality code and also committed finished GUI code to GitHub
-+ Updated hours and work log to project management plan(10/27-12/8)
-Jarrett Schott	Hours: 6
-Continued to work on the GUI and ensure other classes are working properly. Worked on some documentation in my code
-	6
-Still working on getting the GUI to look and work exactly how it needs to work. Finished first window, need to work on transitions between windows when clicking on a button.
-	6
-Working on the transitions between windows when a button is pressed
-	6
-Working on creating the add employee page where it allows the client to input 
-	10
+& minor work on slides for presentation
+
+
+****Jarrett Schott**** 10
+
 Creating a confirmation page to allow the client to check the info he inputted before being entered into the database. Also implementing the button to view current employees. This button will open a new window that shows the database.
-	
-Kwong Keong So	Hours: 8
-GUI research and building
-	7
-adding more features in GUI
-	6
-adding more features in GUI
-	8
-redesigning GUI and improvising look of GUI
-	5 
-Improvising look of GUI
-	7
-Improvising look of GUI
 
 
-
-
-
+****Kwong Keong So**** 5
  
+Improvising look of GUI
+
+	
+
+###12/2/15-12/8/15
+****William Goishi****
+
+****Felipe Vargas****
+
+****Ai Enkoji**** 5
+
+Made minor updates to polish the functionality code and also committed finished GUI code to GitHub
+& Updated hours and work log to project management plan(10/27-12/8)
+
+****Jarrett Schott****
+
+****Kwong Keong So**** 7
+
+Improvising look of GUI
+
+
+
