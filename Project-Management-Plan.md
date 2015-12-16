@@ -55,7 +55,7 @@ The scope of this agricultural business application, is to develop a working env
 # PROJECT TIMELINE 
 
 
-## Task	
+### Task	
 Plan Each Class and develop UML diagrams
 
 ****Description: ****Take time to describe amongst the team the necessary classes for each category of the project.
