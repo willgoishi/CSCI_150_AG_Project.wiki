@@ -106,7 +106,7 @@ Kwong Keong So - Programmer with focus on the Income class and its functionaliti
 
 
 ##HOURS CHART –  (ONE WEEK INTERVALS)
-###9/8/15- 9/15/15 Hours
+###9/8/15- 9/15/15
 ****William Goishi**** 10
 
 Class setup and UML diagram design. Learned python.
@@ -129,7 +129,7 @@ Figured out a rough draft of my part of the project and exactly what it needed t
 
 
 
-###9/15/15-9/22/15 Hours 
+###9/15/15-9/22/15 
 ****Wiliam Goishi**** 12
 
 Finished class set up and worked on developing the databases for records.
@@ -154,7 +154,7 @@ Fixed the initial design of my part of the project so it implements all features
 
 
 
-###9/22/15-9/29/15 Hours
+###9/22/15-9/29/15
 ****Wiliam Goishi**** 12
 
 Finished the database records and worked on storing functions and retrieving functions.
@@ -178,7 +178,7 @@ Made the UML diagram for the employee part of the project. Almost finished the t
 (Working on Database, Main, and Income)
 
 
-###9/29/15-10/6/15 Hours
+###9/29/15-10/6/15
 ****Wiliam Goishi**** 16
 
 Began testing and tracing of functions to make sure all functionalities met the standards set.
@@ -201,7 +201,7 @@ Finished the Code Academy Python Tutorial, continued to work on the Employee cla
 (Working on Database, Main, and Income, UML Diagram making)
 
 
-###10/6/15-10/13/15 Hours
+###10/6/15-10/13/15
 ****Wiliam Goishi**** 22
 
 Traced class functionality and develop room for future features to be set up.
@@ -228,7 +228,7 @@ Finished both employee and employee database classes. Starting to watch tutorial
 (Fixing and debugging)
 
 
-###10/13/15-10/20/15 Hours
+###10/13/15-10/20/15
 ****Wiliam Goishi**** 15
 
 Gui class development and testing. Managed and set up templates for teammates towards what needed completion
@@ -251,7 +251,7 @@ Out of country, no internet or computer access.
 
 (Fixing and debugging)
 
-###10/20/15-10/27/15 Hours
+###10/20/15-10/27/15
 ****Wiliam Goishi**** 12
 
 Refined Gui class and began testing and linking of functions toward interface and usage.
