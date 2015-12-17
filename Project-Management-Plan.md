@@ -384,7 +384,12 @@ redesigning GUI and improvising look of GUI
 
 
 ###11/25/15-12/2/15
-****William Goishi****
+****William Goishi**** 8
+
+updated self to all functions in the records class file to fix the error with positional arguments
+& updated error message boxes to appear if database is not created or some other pre condition is not met.
+
+
 
 ****Felipe Vargas**** 12
  
@@ -409,7 +414,9 @@ Improvising look of GUI
 	
 
 ###12/2/15-12/8/15
-****William Goishi****
+****William Goishi**** 8
+
+updated payroll widgets and specific/ minor details
 
 ****Felipe Vargas****
 
