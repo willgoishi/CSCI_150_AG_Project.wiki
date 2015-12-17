@@ -4,7 +4,9 @@ Felipe's Expense UML
 ![](http://oi67.tinypic.com/wumbs6.jpg)
 
 Andy's Income UML
-![](http://i62.tinypic.com/2cdii6a.png)
+![](http://i64.tinypic.com/1zf3515.png)
+
+![](http://i64.tinypic.com/34nf9so.png)
 
 Will's Records UML
 ![](http://i68.tinypic.com/2n65g1f.png)
